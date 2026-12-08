@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/miidllaj-786/midlaj/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/miidllaj-786/midlaj/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/miidllaj-786/midlaj/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/miidllaj-786/midlaj/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/miidllaj-786/midlaj/tree/master/0205-isomorphic-strings) |
@@ -152,9 +153,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/miidllaj-786/midlaj/tree/master/0020-valid-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/miidllaj-786/midlaj/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Counting Sort
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/miidllaj-786/midlaj/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/miidllaj-786/midlaj/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
