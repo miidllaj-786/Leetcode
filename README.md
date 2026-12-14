@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/miidllaj-786/midlaj/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/miidllaj-786/midlaj/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/miidllaj-786/midlaj/tree/master/0506-relative-ranks) |
+| [0704-binary-search](https://github.com/miidllaj-786/midlaj/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/miidllaj-786/midlaj/tree/master/0724-find-pivot-index) |
 | [1207-unique-number-of-occurrences](https://github.com/miidllaj-786/midlaj/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/miidllaj-786/midlaj/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -163,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/miidllaj-786/midlaj/tree/master/0020-valid-parentheses) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/miidllaj-786/midlaj/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
