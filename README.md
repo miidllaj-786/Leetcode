@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/miidllaj-786/midlaj/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/miidllaj-786/midlaj/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/miidllaj-786/midlaj/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/miidllaj-786/midlaj/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/miidllaj-786/midlaj/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -168,4 +169,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/miidllaj-786/midlaj/tree/master/0704-binary-search) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/miidllaj-786/midlaj/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/miidllaj-786/midlaj/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
