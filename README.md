@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/miidllaj-786/midlaj/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/miidllaj-786/midlaj/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/miidllaj-786/midlaj/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/miidllaj-786/midlaj/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/miidllaj-786/midlaj/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/miidllaj-786/midlaj/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/miidllaj-786/midlaj/tree/master/0506-relative-ranks) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/miidllaj-786/midlaj/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/miidllaj-786/midlaj/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/miidllaj-786/midlaj/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/miidllaj-786/midlaj/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/miidllaj-786/midlaj/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/miidllaj-786/midlaj/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/miidllaj-786/midlaj/tree/master/0389-find-the-difference) |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/miidllaj-786/midlaj/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/miidllaj-786/midlaj/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/miidllaj-786/midlaj/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/miidllaj-786/midlaj/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/miidllaj-786/midlaj/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/miidllaj-786/midlaj/tree/master/0389-find-the-difference) |
 | [0506-relative-ranks](https://github.com/miidllaj-786/midlaj/tree/master/0506-relative-ranks) |
@@ -118,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/miidllaj-786/midlaj/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/miidllaj-786/midlaj/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/miidllaj-786/midlaj/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/miidllaj-786/midlaj/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/miidllaj-786/midlaj/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/miidllaj-786/midlaj/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/miidllaj-786/midlaj/tree/master/1486-xor-operation-in-an-array) |
@@ -130,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/miidllaj-786/midlaj/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/miidllaj-786/midlaj/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/miidllaj-786/midlaj/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/miidllaj-786/midlaj/tree/master/0389-find-the-difference) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/miidllaj-786/midlaj/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -171,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/miidllaj-786/midlaj/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/miidllaj-786/midlaj/tree/master/0704-binary-search) |
 ## Dynamic Programming
 |  |
