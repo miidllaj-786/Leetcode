@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/miidllaj-786/midlaj/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/miidllaj-786/midlaj/tree/master/0709-to-lower-case) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/miidllaj-786/midlaj/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1576-replace-all-s-to-avoid-consecutive-repeating-characters](https://github.com/miidllaj-786/midlaj/tree/master/1576-replace-all-s-to-avoid-consecutive-repeating-characters) |
 | [1773-count-items-matching-a-rule](https://github.com/miidllaj-786/midlaj/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/miidllaj-786/midlaj/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Sorting
