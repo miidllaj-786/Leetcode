@@ -1,0 +1,16 @@
+class Solution {
+  List<int> finalPrices(List<int> prices) {
+    List<int> result = List.from(prices);
+
+    for (int i = 0; i < prices.length; i++) {
+      for (int j = i + 1; j < prices.length; j++) {
+        if (prices[j] <= prices[i]) {
+          result[i] = prices[i] - prices[j];
+          break;
+        }
+      }
+    }
+
+    return result;
+  }
+}
